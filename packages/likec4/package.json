@@ -206,7 +206,7 @@
     "birpc": "catalog:vite",
     "clsx": "catalog:react",
     "conf": "^15.1.0",
-    "defu": "^6.1.4",
+    "defu": "^6.1.5",
     "esbuild-node-externals": "catalog:esbuild",
     "esm-env": "catalog:utils",
     "fast-equals": "catalog:utils",
